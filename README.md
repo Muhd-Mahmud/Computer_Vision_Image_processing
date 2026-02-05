@@ -1008,7 +1008,7 @@
 
 
 
-**\*\*Institution\*\*: \[Your University Name]**  
+**\*\*Institution\*\*: \Belgorod State National Research Institute**  
 
 **\*\*Course\*\*: Computer Vision \& Digital Image Processing**  
 
